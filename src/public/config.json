@@ -1,0 +1,8 @@
+{
+  "name": "Amazon Price Tracker",
+  "tagline": "Monitor Amazon product prices and get alerts",
+  "example": "Track the price of this Amazon product: https://www.amazon.com/dp/B08N5WRWNW and alert me when it drops below $500",
+  "buttonText": "Search",
+  "workingText": "Searching...",
+  "statusText": "Amazon Price Tracker is working..."
+}
